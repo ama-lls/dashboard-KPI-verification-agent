@@ -10,9 +10,9 @@ BI-аналитики
 
 ## Инструменты
 
-- **FineBI**
 - **Python**
 - **Pandas**
+- **FineBI**
 - **Excel**
 - **LLM (GigaChat)**
 
